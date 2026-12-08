@@ -6,13 +6,13 @@ Mod 开启 SCUM 资源中的 `CanContainNonEmptyEntries`。该资源字段没有
 
 ## 下载
 
-[直接下载 PAK](https://github.com/shisanliuli/scum-nested-clothing-pack/raw/refs/heads/main/download/pakchunk908-%E5%A5%97%E5%8C%85_P.pak)
+[下载压缩包](https://github.com/shisanliuli/scum-nested-clothing-pack/releases/latest/download/SCUM-NestedClothingPack-v1.0.0.zip)
 
 也可以在 [Releases 页面](https://github.com/shisanliuli/scum-nested-clothing-pack/releases)查看版本和校验信息。
 
 ## 安装
 
-将 `pakchunk908-套包_P.pak` 放入 SCUM 客户端的 `SCUM\Content\Paks\~Mods` 文件夹。使用此前的套包模组时，请先移除旧 PAK，因为它覆盖相同的背包资源。
+先解压下载的 ZIP，再将其中的 `pakchunk908-套包_P.pak` 放入 SCUM 客户端的 `SCUM\Content\Paks\~Mods` 文件夹。使用此前的套包模组时，请先移除旧 PAK，因为它覆盖相同的背包资源。
 
 ## 从源码构建
 
