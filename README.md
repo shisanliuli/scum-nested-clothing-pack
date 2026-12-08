@@ -6,7 +6,7 @@ Mod 开启 SCUM 资源中的 `CanContainNonEmptyEntries`。该资源字段没有
 
 ## 下载
 
-[下载最新版本 PAK](https://github.com/shisanliuli/scum-nested-clothing-pack/releases/latest/download/pakchunk908-%E5%A5%97%E5%8C%85_P.pak)
+[直接下载 PAK](https://github.com/shisanliuli/scum-nested-clothing-pack/raw/refs/heads/main/download/pakchunk908-%E5%A5%97%E5%8C%85_P.pak)
 
 也可以在 [Releases 页面](https://github.com/shisanliuli/scum-nested-clothing-pack/releases)查看版本和校验信息。
 
