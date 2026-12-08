@@ -1,0 +1,6 @@
+/bin/
+/obj/
+/build/
+/_extract/
+/repak.exe
+/release/*.pak
